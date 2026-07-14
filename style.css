@@ -1,0 +1,148 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap');
+
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("image/image.jpg");
+    background-position: center;
+    height: 100vh;
+}
+
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 8%;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+color: #d4af37;
+}
+
+nav h1{
+    color: aliceblue;
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+nav div{
+    display: flex;
+    gap: 15px;
+}
+
+button{
+    padding: 14px 28px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+button:hover{
+    transform: translateY(-3px);
+}
+
+button:first-child{
+    background: transparent;
+    border: 2px solid white;
+    color: beige;
+}
+
+button:last-child{
+    background: darkgoldenrod;
+    color: aliceblue;
+}
+
+.hero-content{
+    color: bisque;
+    width: 600px;
+    margin-left: 8%;
+    margin-top: 140px;
+}
+
+.hero-content h2, nav h1{
+    font-family: "playfair display",serif;
+
+}
+
+
+
+.hero-content h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.hero-content p{
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero-content a{
+    text-decoration: none;
+    color: beige;
+    background-color: darkgoldenrod;
+    display: inline;
+    padding: 16px 35px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+
+}
+
+.hero-content a:hover{
+    background-color: #b89025;
+    transform: translateY(-3px);
+}
+
+@media ( max-width: 768px) {
+    nav ul{
+        display: none;
+    }
+
+   nav div {
+        display: none;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .hero-content{
+        width: 90%;
+        margin-top: 80px;
+    }
+    .hero-content h2{
+        font-size: 38px;
+    }
+
+    .hero-content p{
+        font-size: 16px;
+    }
+}
